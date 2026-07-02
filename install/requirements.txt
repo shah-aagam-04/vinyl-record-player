@@ -1,0 +1,5 @@
+mfrc522
+gpiozero
+spidev
+rpi-lgpio
+python-mpd2
